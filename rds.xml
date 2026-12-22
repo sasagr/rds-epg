@@ -5,76 +5,6 @@
     <display-name>RDS Social TV</display-name>
     <icon src="https://i.imgur.com/TY6FhqI.png" />
   </channel>
-  <programme start="20261220210000 +0100" stop="20261221010000 +0100" channel="RDSSocialTV.it">
-    <title lang="it">Francesca Romana &amp; Paolo</title>
-    <desc lang="it">Con Francesca Romana D'Andrea, Paolo Piva.</desc>
-    <credits>
-      <presenter>Francesca Romana D'Andrea</presenter>
-      <presenter>Paolo Piva</presenter>
-    </credits>
-  </programme>
-  <programme start="20261221010000 +0100" stop="20261221050000 +0100" channel="RDSSocialTV.it">
-    <title lang="it">Corrado Trisoglio</title>
-    <desc lang="it">Con Corrado Trisoglio.</desc>
-    <credits>
-      <presenter>Corrado Trisoglio</presenter>
-    </credits>
-  </programme>
-  <programme start="20261221050000 +0100" stop="20261221070000 +0100" channel="RDSSocialTV.it">
-    <title lang="it">Max Del Buono</title>
-    <desc lang="it">Con Max Del Buono.</desc>
-    <credits>
-      <presenter>Max Del Buono</presenter>
-    </credits>
-  </programme>
-  <programme start="20261221070000 +0100" stop="20261221100000 +0100" channel="RDSSocialTV.it">
-    <title lang="it">Beppe &amp; Melania</title>
-    <desc lang="it">Con Melania Agrimano, Beppe De Marco.</desc>
-    <credits>
-      <presenter>Melania Agrimano</presenter>
-      <presenter>Beppe De Marco</presenter>
-    </credits>
-  </programme>
-  <programme start="20261221100000 +0100" stop="20261221120000 +0100" channel="RDSSocialTV.it">
-    <title lang="it">Anna &amp; Leo</title>
-    <desc lang="it">Con Anna Pettinelli, Leo Di Bello.</desc>
-    <credits>
-      <presenter>Anna Pettinelli</presenter>
-      <presenter>Leo Di Bello</presenter>
-    </credits>
-  </programme>
-  <programme start="20261221120000 +0100" stop="20261221150000 +0100" channel="RDSSocialTV.it">
-    <title lang="it">Petra &amp; Giovanni</title>
-    <desc lang="it">Con Petra Loreggian, Giovanni Vernia.</desc>
-    <credits>
-      <presenter>Petra Loreggian</presenter>
-      <presenter>Giovanni Vernia</presenter>
-    </credits>
-  </programme>
-  <programme start="20261221150000 +0100" stop="20261221190000 +0100" channel="RDSSocialTV.it">
-    <title lang="it">Roberta &amp; Claudio</title>
-    <desc lang="it">Con Roberta Lanfranchi, Claudio Guerrini.</desc>
-    <credits>
-      <presenter>Roberta Lanfranchi</presenter>
-      <presenter>Claudio Guerrini</presenter>
-    </credits>
-  </programme>
-  <programme start="20261221190000 +0100" stop="20261221210000 +0100" channel="RDSSocialTV.it">
-    <title lang="it">Francesca Romana &amp; Renzo</title>
-    <desc lang="it">Con Francesca Romana D'Andrea, Renzo Di Falco.</desc>
-    <credits>
-      <presenter>Francesca Romana D'Andrea</presenter>
-      <presenter>Renzo Di Falco</presenter>
-    </credits>
-  </programme>
-  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="RDSSocialTV.it">
-    <title lang="it">Francesca Romana &amp; Paolo</title>
-    <desc lang="it">Con Francesca Romana D'Andrea, Paolo Piva.</desc>
-    <credits>
-      <presenter>Francesca Romana D'Andrea</presenter>
-      <presenter>Paolo Piva</presenter>
-    </credits>
-  </programme>
   <programme start="20261221220000 +0100" stop="20261222010000 +0100" channel="RDSSocialTV.it">
     <title lang="it">Elisabetta &amp; Jason</title>
     <desc lang="it">Con Jason Gagliani, Elisabetta Sacchi.</desc>
@@ -424,5 +354,8 @@
       <presenter>Francesca Romana D'Andrea</presenter>
       <presenter>Alessandro Corsi</presenter>
     </credits>
+  </programme>
+  <programme start="20261228010000 +0100" stop="20261228050000 +0100" channel="RDSSocialTV.it">
+    <title lang="it">Notte RDS</title>
   </programme>
 </tv>
